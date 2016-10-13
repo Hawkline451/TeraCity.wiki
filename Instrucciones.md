@@ -1,7 +1,8 @@
-Para los colaboradores:
+Instrucciones
 
 En windows primero se debe instalar Git
 Se debe revisar que los nombres de usuarios concuerden con el nombre del computador al momento de realizar los commit.
+Usar cliente git es optativo
 
 En la consola de comandos revisar nombre y email.
 
@@ -12,3 +13,15 @@ Dichos datos deben concoordar con los datos de la cuenta GitHub si no lo concuer
 
 git config --global user.name "nuevoNombre"
 git config --global user.email "nuevoEmail"
+
+Build y ejecucion
+
+<ul class="ulStyle">
+            <li>En Windows
+En el directorio de origen en la consola ejecutar el comando gradlew eclipse</span></li>           
+</ul>
+
+En Linux
+sudo ./gradlew eclipse
+
+Ahora ya ejecutado gradle, pueden volver a hacer un import existing project en eclipse, pero a un workspace personalizado, esta vez usando import existing project sobre teracity, con el gradle eclipse hecho, les deberia dejar importar el proyecto (les recomiendo crear un working set ya que importa cada branch por separado) 
