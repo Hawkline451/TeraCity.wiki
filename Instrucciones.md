@@ -26,3 +26,4 @@ sudo ./gradlew eclipse</li>
 Ahora ya ejecutado gradle, pueden volver a hacer un import existing project en eclipse, pero a un workspace personalizado, esta vez usando import existing project sobre teracity, con el gradle eclipse hecho, les deberia dejar importar el proyecto (les recomiendo crear un working set ya que importa cada branch por separado).
 
 El proyecto funciona en correctamente en eclipse Mars, en Neon se han encontrado problemas y en Kepler no funciona. 
+Asegurarse que tengan las variables de entorno con java 8 seteadas correctamente
