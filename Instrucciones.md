@@ -17,11 +17,12 @@ git config --global user.email "nuevoEmail"
 Build y ejecucion
 
 <ul class="ulStyle">
-            <li>En Windows
-En el directorio de origen en la consola ejecutar el comando gradlew eclipse</span></li>           
+<li>En Windows:
+En el directorio de origen en la consola ejecutar el comando gradlew eclipse</span></li>         
+<li>En Linux:
+sudo ./gradlew eclipse</li>           
 </ul>
 
-En Linux
-sudo ./gradlew eclipse
+Ahora ya ejecutado gradle, pueden volver a hacer un import existing project en eclipse, pero a un workspace personalizado, esta vez usando import existing project sobre teracity, con el gradle eclipse hecho, les deberia dejar importar el proyecto (les recomiendo crear un working set ya que importa cada branch por separado).
 
-Ahora ya ejecutado gradle, pueden volver a hacer un import existing project en eclipse, pero a un workspace personalizado, esta vez usando import existing project sobre teracity, con el gradle eclipse hecho, les deberia dejar importar el proyecto (les recomiendo crear un working set ya que importa cada branch por separado) 
+El proyecto funciona en correctamente en eclipse Mars, en Neon se han encontrado problemas y en Kepler no funciona. 
