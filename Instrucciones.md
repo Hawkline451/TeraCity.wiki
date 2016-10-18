@@ -7,7 +7,7 @@ Usar cliente git es optativo.
 
 En la consola de comandos revisar nombre y email.
 
-git config --global user.name
+git config --global user.name<br>
 git config --global user.email
 
 Dichos datos deben concoordar con los datos de la cuenta GitHub si no lo concuerdan deben cambiarse
