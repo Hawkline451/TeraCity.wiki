@@ -1,11 +1,11 @@
-Pablo Badilla
-Esteban Cifuentes
-Felipe Geldres
-Damián Ibarra
-Joaquin Jil
-Carlos Meneses
-Simon Rabourg
-Alberto Sara
-Rodrigo Vera
-Camilo Zenteno
-Miguel Zúñiga 
+* Pablo Badilla
+* Esteban Cifuentes
+* Felipe Geldres
+* Damián Ibarra
+* Joaquin Jil
+* Carlos Meneses
+* Simon Rabourg
+* Alberto Sara
+* Rodrigo Vera
+* Camilo Zenteno
+* Miguel Zúñiga 
