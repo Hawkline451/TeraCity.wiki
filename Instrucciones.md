@@ -16,10 +16,10 @@ git config --global user.email "nuevoEmail"
 
 ##Compilar y ejecutar
 
-+En Windows:
-En el directorio de origen de Teracity ejecutar el comando gradlew eclipse en la consola         
-+En Linux:
-sudo ./gradlew eclipse         
+* En Windows:
+    En el directorio de origen de Teracity ejecutar el comando gradlew eclipse en la consola         
+* En Linux:
+    sudo ./gradlew eclipse         
 
 
 Ahora ya ejecutado gradle, pueden volver a hacer un import existing project en eclipse, pero a un workspace personalizado, esta vez usando import existing project sobre teracity, con el gradle eclipse hecho, les deberia dejar importar el proyecto (les recomiendo crear un working set ya que importa cada branch por separado).
