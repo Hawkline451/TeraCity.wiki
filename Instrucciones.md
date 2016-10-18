@@ -1,6 +1,7 @@
 ##Requerimientos Previos
 
-En windows primero se debe instalar Git
+En windows primero debe estar instalado Git, para distribuciones de linux deberia estar Git por defecto.
+
 Se debe revisar que los nombres de usuarios concuerden con el nombre del computador al momento de realizar los commit.
 Usar cliente git es optativo.
 
@@ -22,7 +23,7 @@ git config --global user.email "nuevoEmail"
     sudo ./gradlew eclipse         
 
 
-Ahora ya ejecutado gradle, pueden hacer un import en eclipse, pero esta vez a un workspace personalizado, usando import existing project sobre teracity, con el gradle eclipse hecho (les recomiendo crear un working set ya que importa cada branch por separado).
+Ahora ya ejecutado gradle, pueden hacer un import en eclipse, pero esta vez a un workspace personalizado, usando import existing project sobre teracity. Con el gradle eclipse hecho (les recomiendo crear un working set ya que importa cada branch por separado).
 
-El proyecto funciona en correctamente en eclipse Mars, en Neon se han encontrado problemas y en Kepler no funciona. 
+El proyecto funciona en correctamente en eclipse Mars, en Neon no se han encontrado problemas y en Kepler no funciona, debido a problemas con las dependencias. 
 Asegurarse que tengan las variables de entorno con java 8 seteadas correctamente
