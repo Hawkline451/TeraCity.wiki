@@ -1,4 +1,4 @@
-Instrucciones
+##Requerimientos Previos
 
 En windows primero se debe instalar Git
 Se debe revisar que los nombres de usuarios concuerden con el nombre del computador al momento de realizar los commit.
@@ -14,7 +14,7 @@ Dichos datos deben concoordar con los datos de la cuenta GitHub si no lo concuer
 git config --global user.name "nuevoNombre"
 git config --global user.email "nuevoEmail"
 
-Build y ejecucion
+##Compilar y ejecutar
 
 <ul class="ulStyle">
 <li>En Windows:
