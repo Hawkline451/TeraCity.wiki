@@ -25,7 +25,7 @@ git config --global user.email "nuevoEmail"
 
 Ahora ya ejecutado gradle, pueden hacer un import en eclipse, pero esta vez a un workspace personalizado, usando import existing project sobre teracity (les recomiendo crear un working set ya que importa cada branch por separado).
 
-El proyecto funciona en correctamente en eclipse Mars, en Neon no se han encontrado problemas y en Kepler no funciona, debido a problemas con las dependencias. 
+El proyecto funciona correctamente en eclipse Mars, en Neon no se han encontrado problemas y en Kepler no funciona, debido a problemas con las dependencias. 
 Asegurarse que tengan las variables de entorno con java 8 seteadas correctamente.
 
 Por último para ejecutara TeraCity en eclipse, se debe ejecutar el main que se encuentra en el paquete PC.
