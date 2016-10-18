@@ -12,7 +12,7 @@ git config --global user.email
 
 Dichos datos deben concoordar con los datos de la cuenta GitHub si no lo concuerdan deben cambiarse
 
-git config --global user.name "nuevoNombre"
+git config --global user.name "nuevoNombre" <br>
 git config --global user.email "nuevoEmail"
 
 ##Compilar y ejecutar
