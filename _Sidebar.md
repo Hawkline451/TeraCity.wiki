@@ -1,5 +1,8 @@
 - [[Home]]
+  - [[Instrucciones]]
   - [[Requisitos de Usuario]]
+  - [[Integrantes]]
+  
 - Dev / Modder Intro
   
 - Guides
