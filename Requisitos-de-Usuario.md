@@ -2,9 +2,7 @@
 Visualizar el coverage de los test del codigo en los edificios, verde donde el codigo este cubierto y rojo en el caso que no lo este.
 
 RS 001 : [#1](https://github.com/Hawkline451/TeraCity/issues/15)
-
 RS 002: [#2](https://github.com/Hawkline451/TeraCity/issues/2)
-
 RS 003: [#3](https://github.com/Hawkline451/TeraCity/issues/13)
 
 
