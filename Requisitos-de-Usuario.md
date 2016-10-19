@@ -1,6 +1,6 @@
 ### RU 001: Mostrar Coverage en edificios.
 Visualizar el coverage de los test del codigo en los edificios, verde donde el codigo este cubierto y rojo en el caso que no lo este
-
+RS 002: [#2](https://github.com/Hawkline451/TeraCity/issues/2)
 ### RU 002: Busqueda textual de codigo.
 Debe poder realizarse una búsqueda de texto en el código, resaltando los lugares en donde se encuentran coincidencias.
 
