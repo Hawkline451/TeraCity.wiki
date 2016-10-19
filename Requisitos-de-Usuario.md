@@ -1,9 +1,9 @@
 ### [RU 001](https://github.com/Hawkline451/TeraCity/issues/1): Mostrar Coverage en edificios. 
 Visualizar el coverage de los test del codigo en los edificios, verde donde el codigo este cubierto y rojo en el caso que no lo este.
 
-RS 001 : [#1](https://github.com/Hawkline451/TeraCity/issues/15)
-RS 002: [#2](https://github.com/Hawkline451/TeraCity/issues/2)
-RS 003: [#3](https://github.com/Hawkline451/TeraCity/issues/13)
+1. RS 001 : [#1](https://github.com/Hawkline451/TeraCity/issues/15)
+2. RS 002: [#2](https://github.com/Hawkline451/TeraCity/issues/2)
+3. RS 003: [#3](https://github.com/Hawkline451/TeraCity/issues/13)
 
 
 ### RU 002: Busqueda textual de codigo.
