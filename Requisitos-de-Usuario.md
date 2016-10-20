@@ -4,7 +4,7 @@ Visualizar el coverage de los test del codigo en los edificios, verde donde el c
 ### [RU 002](https://github.com/Hawkline451/TeraCity/issues/3): Busqueda textual de codigo.
 Debe poder realizarse una búsqueda de texto en el código, resaltando los lugares en donde se encuentran coincidencias.
 
-###  [R 003](https://github.com/Hawkline451/TeraCity/issues/10): Calidad del código.
+###  [RU 003](https://github.com/Hawkline451/TeraCity/issues/10): Calidad del código.
 Se puede visualizar con highlights las lineas con problemas de calidad según FindBugs o
 PMD.
 Esto se puede hacer por ejemplo, marcando las lineas con problemas en rojo semi-transparente.
