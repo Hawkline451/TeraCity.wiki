@@ -10,7 +10,7 @@ PMD.
 Esto se puede hacer por ejemplo, marcando las lineas con problemas en rojo semi-transparente.
 
 ### [RU 004](https://github.com/Hawkline451/TeraCity/issues/4): Cambios entre Commits.
-Se debe mostrar las diferencias entre los commits. Además, hay que mostrar quien fue el autor del commit y la fecha (?) de este.
+Se debe mostrar las diferencias entre los commits. Además, hay que mostrar quien fue el autor del commit y la fecha de este.
 
 ### [RU 005](https://github.com/Hawkline451/TeraCity/issues/5) : Modificar edificios sin destruir la ciudad.
 Agregar la característica de remplazar un edificio o parte de este sin destruirlo o destruir toda la ciudad. Además, se pide que esto no degrade el rendimiento.
