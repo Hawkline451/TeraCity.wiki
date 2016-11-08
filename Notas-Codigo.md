@@ -5,3 +5,5 @@ Aca van todos los descubrimientos :+1:
 
 * WorldCodeCity world.generator CodeCityProjectLoader-> Representacion binaria del codigo
 * Manipulacion altura de edificios org.terasology.codecity.world.structure.scale
+
+*En el package org.terasology.rendering.nui.layers.ingame.coloring (en engine) se encuentran los menus dentro del juego para las distintas métricas que permiten colorear, escogiendo caras y colores.
