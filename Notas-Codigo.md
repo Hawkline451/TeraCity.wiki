@@ -8,3 +8,5 @@ Aca van todos los descubrimientos :+1:
 * Manipulacion altura de edificios org.terasology.codecity.world.structure.scale
 
 * En el package org.terasology.rendering.nui.layers.ingame.coloring (en engine) se encuentran los menus dentro del juego para las distintas métricas que permiten colorear, escogiendo caras y colores.
+
+* En engine -> src/main/resources se crean los botones y menús. Pueden ser editados, modificados o bien crearse nuevos a partir de esto. Los archivos de interés son aquellos que finalizan con la extensión *.ui
