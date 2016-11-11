@@ -17,9 +17,9 @@ git config --global user.email "nuevoEmail"
 
 Deben clonar el rep de https://github.com/Hawkline451/TeraCity/
 Para los commit deben crear una branch en el proyecto con el nombre 2016_2_TuRequisito, luego moverse a la nueva branch para ello:
-* git checkout -b 2016_2_TuRequisito
+*     git checkout -b 2016_2_TuRequisito
 * revisar si estas en la rama con git status
-* Si se agregaron archivos nuevos ejecutar git add modules/
+* Si se agregaron archivos nuevos (Solo si se agregaron!!!) ejecutar git add modules/DirectorioDeLosArchivosAgregados
 * Realizar el commit git commit -A -m "Este es mi mensaje para el commit"
 * Realizar el push para subir el repo git push -u 2016_2_TuRequisito
 
