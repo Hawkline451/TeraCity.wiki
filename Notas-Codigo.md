@@ -10,6 +10,7 @@ Aca van todos los descubrimientos :+1:
 
 * En el package org.terasology.rendering.nui.layers.ingame.coloring (en engine) se encuentran los menus dentro del juego para las distintas métricas que permiten colorear, escogiendo caras y colores.
 
+* Dentro del juego se presiona "K" para estudiar el código de las clases representadas como edificios.
 * En engine -> src/main/resources se crean los botones y menús. Pueden ser editados, modificados o bien crearse nuevos a partir de esto. Los archivos de interés son aquellos que finalizan con la extensión *.ui
 
 * Para estudiar qué hace cada botón del menú, se recomienda revisar el archivo .ui respectivo (ver punto anterior), luego realizar búsqueda de texto (Ctrl + H) con la id del botón. Esto les llevará al código del menú que corresponde, lo que ayudará a estudiar en detalle cómo funciona el botón a estudiar (o el elemento, o lo que sea que estás estudiando de la interfaz).
